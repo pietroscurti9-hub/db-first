@@ -1,0 +1,20 @@
+
+
+nome tabella: AUTOS [ dati di auto usate messe in vendita ]
+
+
+
+
+ID         --BIGINT              --UNIQUE, AUTOINCREMENT, NOTNULL       - PRIMARY KEY
+
+BRAND      --VARCHAR(21)         --NOTNULL, DEFAULT("unknown")
+
+MODEL      --VARCHAR(40)         --NOTNULL, DEFAULT("unknown")
+
+YEAR       --YEAR                --NOTNULL, DEFAULT("0000")
+
+MILEAGE    --INT                 --NOTNULL, DEFAULT("0000")
+
+PRICE      --INT                 --NULL
+
+FUEL_TYPE  --VARCHAR(10)         --NOTNULL, DEFAULT("unknown")
